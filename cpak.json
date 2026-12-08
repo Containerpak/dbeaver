@@ -4,7 +4,7 @@
   "name": "DBeaver Community",
   "description": "Work with SQL databases through a universal desktop client.",
   "version": "26.2.0",
-  "image": "ghcr.io/containerpak/dbeaver@sha256:ab9f6c2256d094ac2cac80d9e2e8f00289e84adaab80160cf335d1c363ff537e",
+  "image": "ghcr.io/containerpak/dbeaver@sha256:7628e9ed1eb7a9ab91266751e74523a2e49d64e63f990ccbe61a5712524be94a",
   "binaries": [
     "/usr/bin/dbeaver"
   ],
